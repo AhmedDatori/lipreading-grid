@@ -1,0 +1,7 @@
+torch
+numpy
+pandas
+matplotlib
+opencv-python-headless
+mediapipe==0.10.35
+tabulate
